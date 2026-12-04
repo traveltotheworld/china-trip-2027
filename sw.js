@@ -1,4 +1,4 @@
-const CACHE="china-trip-v82-modern-ui";
+const CACHE="china-trip-v58-baidumap-explicit-origin-destination";
 const ASSETS=[
   "/assets/china-trip-hero-v29.jpg",
   "/assets/supabase-data.js",
@@ -19,8 +19,6 @@ const ASSETS=[
   "/members.html",
   "/trip-info.html",
   "/assets/style.css",
-  "/assets/modern.css",
-  "/assets/modern.js",
   "/assets/app.js",
   "/assets/luggage.js",
   "/data/members.json",

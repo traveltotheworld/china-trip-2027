@@ -547,27 +547,30 @@ async function renderTripInfo(){
 
 
 function baiduDirectionLink(route){
- const origin=encodeURIComponent(route.originZh);
- const destination=encodeURIComponent(route.destinationZh);
- const mode=encodeURIComponent(route.mode||"transit");
- const region=encodeURIComponent(route.regionZh||"中国");
- return `https://api.map.baidu.com/direction?origin=${origin}&destination=${destination}&mode=${mode}&region=${region}&output=html&src=webapp.chinatrip2027`;
+ const params=new URLSearchParams({
+  origin:route.originZh,
+  destination:route.destinationZh,
+  mode:route.mode||"transit",
+  region:route.regionZh||"中国",
+  src:"webapp.chinatrip2027"
+ });
+ // Use Baidu Maps' map-site direction page, not the developer API endpoint.
+ return `https://map.baidu.com/direction?${params.toString()}`;
 }
 
 function baiduLink(query,region){
- const route=splitBaiduRoute(query);
+ const text=String(query||"").trim();
+ const route=splitBaiduRoute(text);
  if(route){
-  const params=new URLSearchParams({
-   origin:route.origin,
-   destination:route.destination,
+  return baiduDirectionLink({
+   originZh:route.origin,
+   destinationZh:route.destination,
    mode:"transit",
-   region:region||"中国",
-   output:"html",
-   src:"webapp.chinatrip2027"
+   regionZh:region||"中国"
   });
-  return `https://api.map.baidu.com/direction?${params.toString()}`;
  }
- return `https://map.baidu.com/search/${encodeURIComponent(query)}/@?querytype=s&wd=${encodeURIComponent(query)}`;
+ const params=new URLSearchParams({query:text,region:region||"中国"});
+ return `https://map.baidu.com/search/${encodeURIComponent(text)}/?${params.toString()}`;
 }
 
 function splitBaiduRoute(activity){
