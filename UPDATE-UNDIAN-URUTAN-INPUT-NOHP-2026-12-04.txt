@@ -1,9 +1,0 @@
-UPDATE 4 DESEMBER 2026 - URUTAN PEMENANG DAN NOMOR HP PENONTON
-
-1. Urutan nomor pada layar penonton mengikuti waktu data pemenang terakhir disimpan, bukan nomor slot hadiah.
-   Contoh: slot 120 disimpan pertama akan tampil sebagai nomor 1, lalu slot 119 sebagai nomor 2.
-2. Waktu simpan menggunakan kolom updated_at yang sudah dipakai pada tabel undian_winners.
-3. Layar penonton menampilkan nomor HP yang disensor: 4 digit awal + xxxx + 3 digit akhir.
-   Contoh: 08112345333 menjadi 0811-xxxx-333.
-4. Nomor HP asli tetap tersimpan di Supabase untuk kebutuhan admin; snapshot layar penonton hanya menerima nomor yang sudah disensor.
-5. Tidak ada perubahan SQL atau skema database.
