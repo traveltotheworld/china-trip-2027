@@ -1,4 +1,4 @@
-const CACHE="china-trip-v92-group-b-shared-itinerary";
+const CACHE="china-trip-v93-itinerary-group-b-direct-json";
 const ASSETS=[
   "/assets/china-trip-hero-v29.jpg",
   "/assets/supabase-data.js",

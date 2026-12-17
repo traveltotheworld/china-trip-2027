@@ -211,10 +211,18 @@ async function loadItineraryForMember(me){
  const earlyFile=isSeptinoGroup
    ? "data/itinerary-septino-lina-raelyn.json"
    : "data/itinerary-group-b-early.json";
+ const loadFresh=async(path)=>{
+  const response=await fetch(`${path}?v=93`,{cache:"reload"});
+  if(!response.ok)throw new Error(`Unable to load ${path}`);
+  return response.json();
+ };
  try{
-  const earlyData=await getJSON(earlyFile);
-  const commonData=isSeptinoGroup ? {days:[]} : await getJSON("data/itinerary-common.json");
-  const days=[...(earlyData.days||[]),...(commonData.days||[])].sort((a,b)=>(a.date||"").localeCompare(b.date||""));
+  // Always load the deployed JSON files directly. Do not use the connected database
+  // path cache here, because it may still contain the previous Group B itinerary.
+  const earlyData=await loadFresh(earlyFile);
+  const commonData=isSeptinoGroup ? {days:[]} : await loadFresh("data/itinerary-common.json");
+  const days=[...(earlyData.days||[]),...(commonData.days||[])]
+   .sort((a,b)=>(a.date||"").localeCompare(b.date||""));
   const payload={groupId:me?.itineraryGroup||me?.id,days};
   saveOfflineItinerary(me?.id,payload);
   return {days,offline:false};

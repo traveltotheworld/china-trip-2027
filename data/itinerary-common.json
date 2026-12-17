@@ -1,6 +1,6 @@
 {
-  "groupId": "group-b",
-  "appliesTo": "group-b",
+  "groupId": "main-group",
+  "appliesTo": "main-group",
   "status": "final",
   "days": [
     {
