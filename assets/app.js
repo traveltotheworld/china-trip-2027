@@ -422,35 +422,21 @@ async function renderHotel(){
   getJSON("data/members.json")
  ]);
 
- const currentMember=members.find(member=>member.id===getMemberId())||members[0];
- const currentGroup=currentMember.flightGroup||"group-b";
  const allRooms=(roomData.regions&&roomData.regions[0]&&roomData.regions[0].rooms)||[];
- const groupARooms=[{room:"Room 1",members:["Septino","Lina","Raelyn Xenaria Jayanthi"]}];
+ const ownRooms=[{room:"Room 1",members:["Septino","Lina","Raelyn Xenaria Jayanthi"]}];
 
- const visibleHotel=hotels.filter(hotel=>{
-  if(!hotel.groupOnly)return true;
-  return hotel.groupOnly===currentGroup;
- });
-
- $("#content").innerHTML=visibleHotel.map(hotel=>{
-  const city=String(hotel.city||"").toLowerCase();
-  const displayDates=city==="shanghai"
-   ? (currentGroup==="group-a"
-      ? (hotel.datesGroupA||"04–09 Mar 2027")
-      : (hotel.datesGroupB||"06–09 Mar 2027"))
-   : hotel.dates;
-  const rooms=city==="shangrao"?groupARooms:allRooms;
-
+ $("#content").innerHTML=hotels.map(hotel=>{
+  const rooms=hotel.city==="Wuxi" ? ownRooms : allRooms;
   return `
   <section class="hotel-city-card">
    <div class="hotel-city-head">
     <div class="hotel-city-copy">
-     <span class="eyebrow">${hotel.city} • ${displayDates||""}</span>
+     <span class="eyebrow">${hotel.city} • ${hotel.dates||""}</span>
      <h2>${hotel.name}</h2>
      <div class="hotel-address">${hotel.address||""}</div>
     </div>
     <a class="btn hotel-map-btn"
-       href="${baiduLink(hotel.mapsQuery||hotel.name,hotel.city)}"
+       href="${baiduLink(hotel.mapsQuery||hotel.name,hotel.mapsRegion||hotel.city)}"
        target="_blank"
        rel="noopener">
      Open Baidu Maps
@@ -467,7 +453,7 @@ async function renderHotel(){
       ${rooms.map(room=>`
        <article class="hotel-room-card">
         <strong>${room.room}</strong>
-        <span class="room-count">${room.members.length} rooms</span>
+        <span class="room-count">${room.members.length} members</span>
         <ul>${room.members.map(name=>`<li>${name}</li>`).join("")}</ul>
        </article>
       `).join("")}

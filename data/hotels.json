@@ -1,34 +1,34 @@
 [
   {
-    "city": "Shangrao",
-    "name": "Wangxiangu Zhonglou Homestay (Wangxiangu Scenic Area)",
-    "dates": "03–04 Mar 2027",
-    "address": "No. 13 Ludixin Street, Wangxian Village, Wangxian Township, Guangxin District, Shangrao, Jiangxi, China",
-    "mapsQuery": "望仙谷钟楼民宿 上饶",
-    "groupOnly": "group-a",
-    "sourceUrl": "https://id.trip.com/hotels/Shangrao-hotel-detail-111115638/Wangxiangu-Zhonglou-Homestay%28Wangxiangu-Scenic-Area%29/"
+    "city": "Wuxi",
+    "name": "無錫•宜尚丨DESIGNERCINEMANIGHTVIEW高空酒店（三陽廣場無錫站店）",
+    "dates": "03–06 Mar 2027",
+    "address": "宜尚酒店（三阳广场无锡站店），无锡市梁溪区解放北路55号",
+    "mapsQuery": "宜尚酒店（三阳广场无锡站店）",
+    "mapsRegion": "无锡"
   },
   {
     "city": "Shanghai",
-    "name": "Yilong Anyue Hotel (艺龙安悦酒店｜上海顾唐路地铁站店)",
-    "dates": "04–09 Mar 2027",
-    "address": "艺龙安悦酒店（上海顾唐路地铁站店）",
-    "mapsQuery": "艺龙安悦酒店（上海顾唐路地铁站店）",
-    "datesGroupA": "04–09 Mar 2027",
-    "datesGroupB": "06–09 Mar 2027"
+    "name": "Haiyue Mingting Hotel (海玥名庭酒店｜上海南站锦江乐园地铁站店)",
+    "dates": "06–10 Mar 2027",
+    "address": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海市",
+    "mapsQuery": "海玥名庭酒店（上海南站锦江乐园地铁站店）",
+    "mapsRegion": "上海"
   },
   {
     "city": "Suzhou",
-    "name": "Madison Hotel Suzhou Railway Station",
-    "dates": "09–11 Mar 2027",
-    "address": "苏州火车站美仑酒店",
-    "mapsQuery": "苏州火车站美仑酒店"
+    "name": "蘇州火車站美侖酒店",
+    "dates": "10–11 Mar 2027",
+    "address": "苏州火车站美仑酒店，苏州市姑苏区",
+    "mapsQuery": "苏州火车站美仑酒店",
+    "mapsRegion": "苏州"
   },
   {
     "city": "Hangzhou",
-    "name": "Hangzhou Yi Apartment (Zheda Zijingang Branch / Zunteng Wanguo Hotel China Academy of Art Branch)",
+    "name": "杭州西湖區仟茉公寓（浙大紫金港店）",
     "dates": "11–14 Mar 2027",
-    "address": "Hotel name mengikuti jadwal revisi terbaru",
-    "mapsQuery": "杭州憶公寓（浙大紫金港店）"
+    "address": "杭州西湖区仟茉公寓（浙大紫金港店），杭州市西湖区",
+    "mapsQuery": "杭州西湖区仟茉公寓（浙大紫金港店）",
+    "mapsRegion": "杭州"
   }
 ]
