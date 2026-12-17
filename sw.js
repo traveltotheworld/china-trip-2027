@@ -1,4 +1,4 @@
-const CACHE="china-trip-v82-modern-ui";
+const CACHE="china-trip-v83-itinerary-baidumap-fix";
 const ASSETS=[
   "/assets/china-trip-hero-v29.jpg",
   "/assets/supabase-data.js",

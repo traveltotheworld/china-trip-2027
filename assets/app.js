@@ -282,10 +282,13 @@ async function renderItinerary(){
                      <td data-label="Action">
                        ${item.baiduMap===true
                          ? `<a class="map-btn navigate-btn compact-map-btn"
-                                href="${item.route ? baiduDirectionLink(item.route) : baiduLink(item.baiduQueryZh||item.activity,"中国")}"
+                                href="${item.route ? baiduDirectionLink(item.route) : baiduLink(item.baiduQueryZh||item.activity,item.baiduQueryRegionZh||"中国")}"
                                 data-baidu-query="${item.baiduQueryZh||item.activity}"
                                 data-baidu-origin="${item.route?.originZh||''}"
                                 data-baidu-destination="${item.route?.destinationZh||''}"
+                                data-baidu-origin-region="${item.route?.originRegionZh||''}"
+                                data-baidu-destination-region="${item.route?.destinationRegionZh||''}"
+                                data-baidu-region="${item.route?.regionZh||item.baiduQueryRegionZh||'中国'}"
                                 target="_blank"
                                 rel="noopener"
                                 aria-label="Open this itinerary location in Baidu Maps">🧭 Baidu Maps</a>`
@@ -551,16 +554,27 @@ function baiduDirectionLink(route){
   origin:route.originZh,
   destination:route.destinationZh,
   mode:route.mode||"transit",
-  region:route.regionZh||"中国"
+  output:"html",
+  src:"webapp.chinatrip2027"
  });
- // Open the Baidu Maps website direction page, not the developer API endpoint.
- return `https://map.baidu.com/direction?${params.toString()}`;
+ if(route.originRegionZh && route.destinationRegionZh && route.originRegionZh!==route.destinationRegionZh){
+  params.set("origin_region",route.originRegionZh);
+  params.set("destination_region",route.destinationRegionZh);
+ } else {
+  params.set("region",route.regionZh||route.originRegionZh||"中国");
+ }
+ return `https://api.map.baidu.com/direction?${params.toString()}`;
 }
 
 function baiduLink(query,region){
  const text=String(query||"").trim();
- const params=new URLSearchParams({wd:text,querytype:"s",region:region||"中国"});
- return `https://map.baidu.com/search/${encodeURIComponent(text)}/?${params.toString()}`;
+ const params=new URLSearchParams({
+  query:text,
+  region:region||"中国",
+  output:"html",
+  src:"webapp.chinatrip2027"
+ });
+ return `https://api.map.baidu.com/place/search?${params.toString()}`;
 }
 
 function splitBaiduRoute(activity){
@@ -571,14 +585,30 @@ function splitBaiduRoute(activity){
  return {origin:match[1].trim(),destination:match[2].trim()};
 }
 
-function baiduAppLink(activity,originZh,destinationZh){
- const src="webapp.chinatrip2027";
- const scheme=/Android/i.test(navigator.userAgent||"")?"bdapp":"baidumap";
+function baiduAppLink(activity,originZh,destinationZh,originRegion,destinationRegion,queryRegion){
+ const ua=navigator.userAgent||"";
+ const scheme=/Android/i.test(ua)?"bdapp":"baidumap";
+ const src=/Android/i.test(ua)?"andr.chinatrip2027.webapp":"ios.chinatrip2027.webapp";
  if(originZh && destinationZh){
-  const params=new URLSearchParams({origin:originZh,destination:destinationZh,mode:"transit",region:"中国",src});
+  const params=new URLSearchParams({
+   origin:originZh,
+   destination:destinationZh,
+   mode:"transit",
+   src
+  });
+  if(originRegion && destinationRegion && originRegion!==destinationRegion){
+   params.set("origin_region",originRegion);
+   params.set("destination_region",destinationRegion);
+  } else {
+   params.set("region",originRegion||destinationRegion||"中国");
+  }
   return `${scheme}://map/direction?${params.toString()}`;
  }
- const params=new URLSearchParams({query:String(activity||""),region:"中国",src});
+ const params=new URLSearchParams({
+  query:String(activity||""),
+  region:queryRegion||"中国",
+  src
+ });
  return `${scheme}://map/place/search?${params.toString()}`;
 }
 
@@ -594,7 +624,14 @@ function openBaiduMapApp(event){
  const onVisibility=()=>{if(document.hidden) appOpened=true;};
  document.addEventListener("visibilitychange",onVisibility);
  // Use Baidu's documented direction URI and pass BOTH explicit endpoints.
- window.location.href=baiduAppLink(activity,link.dataset.baiduOrigin,link.dataset.baiduDestination);
+ window.location.href=baiduAppLink(
+  activity,
+  link.dataset.baiduOrigin,
+  link.dataset.baiduDestination,
+  link.dataset.baiduOriginRegion,
+  link.dataset.baiduDestinationRegion,
+  link.dataset.baiduRegion
+ );
  window.setTimeout(()=>{
   document.removeEventListener("visibilitychange",onVisibility);
   if(!appOpened) window.open(fallback,"_blank","noopener");

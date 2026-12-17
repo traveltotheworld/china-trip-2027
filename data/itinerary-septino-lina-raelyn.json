@@ -80,7 +80,9 @@
             "originZh": "上海浦东国际机场T2航站楼",
             "destinationZh": "上海虹桥站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -98,7 +100,9 @@
             "originZh": "上海虹桥站",
             "destinationZh": "无锡站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "中国",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -116,15 +120,16 @@
             "originZh": "无锡站",
             "destinationZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
           "from": "12:30",
           "to": "12:45",
           "activity": "Checkin at Wuxi Yishang | View High-Rise Hotel (Sanyang Square Wuxi Railway Station Branch)",
-          "baiduMap": true,
-          "baiduQueryZh": "怡尚酒店（无锡火车站三阳广场店），无锡"
+          "baiduMap": false
         },
         {
           "from": "12:45",
@@ -135,7 +140,9 @@
             "originZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "destinationZh": "惠山古镇，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -153,7 +160,9 @@
             "originZh": "惠山古镇，无锡",
             "destinationZh": "南禅寺，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -171,7 +180,9 @@
             "originZh": "南禅寺，无锡",
             "destinationZh": "南长街，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -189,7 +200,9 @@
             "originZh": "南长街，无锡",
             "destinationZh": "清名桥古运河景区，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -207,7 +220,9 @@
             "originZh": "南长街，无锡",
             "destinationZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -232,8 +247,7 @@
           "from": "07:00",
           "to": "07:30",
           "activity": "Breakfast at Wuxi Yishang | View High-Rise Hotel (Sanyang Square Wuxi Railway Station Branch)",
-          "baiduMap": true,
-          "baiduQueryZh": "怡尚酒店（无锡火车站三阳广场店），无锡"
+          "baiduMap": false
         },
         {
           "from": "07:30",
@@ -244,7 +258,9 @@
             "originZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "destinationZh": "鼋头渚风景区，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -262,7 +278,9 @@
             "originZh": "鼋头渚风景区，无锡",
             "destinationZh": "灵山大佛，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -280,7 +298,9 @@
             "originZh": "灵山大佛，无锡",
             "destinationZh": "拈花湾，无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -298,7 +318,9 @@
             "originZh": "拈花湾，无锡",
             "destinationZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -323,8 +345,7 @@
           "from": "08:00",
           "to": "09:00",
           "activity": "Breakfast at Wuxi Yishang | View High-Rise Hotel (Sanyang Square Wuxi Railway Station Branch)",
-          "baiduMap": true,
-          "baiduQueryZh": "怡尚酒店（无锡火车站三阳广场店），无锡"
+          "baiduMap": false
         },
         {
           "from": "09:00",
@@ -335,7 +356,9 @@
             "originZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "destinationZh": "三国水浒景区（三国城），无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -353,7 +376,9 @@
             "originZh": "三国水浒景区（三国城），无锡",
             "destinationZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -378,8 +403,7 @@
           "from": "07:00",
           "to": "08:00",
           "activity": "Breakfast at Wuxi Yishang | View High-Rise Hotel (Sanyang Square Wuxi Railway Station Branch)",
-          "baiduMap": true,
-          "baiduQueryZh": "怡尚酒店（无锡火车站三阳广场店），无锡"
+          "baiduMap": false
         },
         {
           "from": "08:00",
@@ -390,7 +414,9 @@
             "originZh": "怡尚酒店（无锡火车站三阳广场店），无锡",
             "destinationZh": "无锡站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "无锡",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "无锡"
           }
         },
         {
@@ -408,7 +434,9 @@
             "originZh": "无锡站",
             "destinationZh": "上海虹桥站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "中国",
+            "originRegionZh": "无锡",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -426,7 +454,9 @@
             "originZh": "上海虹桥站",
             "destinationZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -444,7 +474,9 @@
             "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "destinationZh": "上海野生动物园",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -462,7 +494,9 @@
             "originZh": "上海野生动物园",
             "destinationZh": "上海浦东国际机场T2航站楼",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -486,7 +520,9 @@
             "originZh": "上海浦东国际机场",
             "destinationZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -510,7 +546,9 @@
             "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "destinationZh": "豫园，上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -528,7 +566,9 @@
             "originZh": "豫园，上海",
             "destinationZh": "上海城隍庙",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -546,7 +586,9 @@
             "originZh": "上海城隍庙",
             "destinationZh": "上海千古情景区",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -564,7 +606,9 @@
             "originZh": "上海千古情景区",
             "destinationZh": "南京路步行街，上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -582,7 +626,9 @@
             "originZh": "南京路步行街，上海",
             "destinationZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         }
       ]
@@ -612,7 +658,9 @@
             "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "destinationZh": "静安寺，上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -630,7 +678,9 @@
             "originZh": "静安寺，上海",
             "destinationZh": "武康路历史文化街区，上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -648,7 +698,9 @@
             "originZh": "武康路历史文化街区，上海",
             "destinationZh": "上海新天地",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -666,7 +718,9 @@
             "originZh": "上海新天地",
             "destinationZh": "田子坊，上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -684,7 +738,9 @@
             "originZh": "田子坊，上海",
             "destinationZh": "复兴东路轮渡站，上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -702,7 +758,9 @@
             "originZh": "东昌路渡口，上海",
             "destinationZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -738,7 +796,9 @@
             "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "destinationZh": "上海迪士尼度假区",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -756,7 +816,9 @@
             "originZh": "上海迪士尼度假区",
             "destinationZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -792,7 +854,9 @@
             "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
             "destinationZh": "上海虹桥站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
           }
         },
         {
@@ -810,7 +874,9 @@
             "originZh": "上海虹桥站",
             "destinationZh": "苏州站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "中国",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -828,7 +894,9 @@
             "originZh": "苏州站",
             "destinationZh": "麦迪逊酒店（苏州火车站店），苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -846,7 +914,9 @@
             "originZh": "麦迪逊酒店（苏州火车站店），苏州",
             "destinationZh": "寒山寺，苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -864,7 +934,9 @@
             "originZh": "寒山寺，苏州",
             "destinationZh": "山塘街（七里山塘），苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -882,7 +954,9 @@
             "originZh": "山塘街（七里山塘），苏州",
             "destinationZh": "麦迪逊酒店（苏州火车站店），苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -918,7 +992,9 @@
             "originZh": "麦迪逊酒店（苏州火车站店），苏州",
             "destinationZh": "虎丘风景区，苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -936,7 +1012,9 @@
             "originZh": "虎丘风景区，苏州",
             "destinationZh": "狮子林，苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -954,7 +1032,9 @@
             "originZh": "狮子林，苏州",
             "destinationZh": "拙政园，苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -972,7 +1052,9 @@
             "originZh": "拙政园，苏州",
             "destinationZh": "平江路历史街区，苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -990,7 +1072,9 @@
             "originZh": "平江路历史街区，苏州",
             "destinationZh": "麦迪逊酒店（苏州火车站店），苏州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -1008,7 +1092,9 @@
             "originZh": "麦迪逊酒店（苏州火车站店），苏州",
             "destinationZh": "苏州站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "苏州",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "苏州"
           }
         },
         {
@@ -1026,7 +1112,9 @@
             "originZh": "苏州站",
             "destinationZh": "杭州西站",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "中国",
+            "originRegionZh": "苏州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1044,7 +1132,9 @@
             "originZh": "杭州西站",
             "destinationZh": "杭州仟茉公寓（浙大紫金港店）",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1086,7 +1176,9 @@
             "originZh": "杭州仟茉公寓（浙大紫金港店）",
             "destinationZh": "杭州宋城",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1104,7 +1196,9 @@
             "originZh": "杭州宋城",
             "destinationZh": "杭州仟茉公寓（浙大紫金港店）",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1140,7 +1234,9 @@
             "originZh": "杭州仟茉公寓（浙大紫金港店）",
             "destinationZh": "灵隐寺及飞来峰景区，杭州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1158,7 +1254,9 @@
             "originZh": "飞来峰景区，杭州",
             "destinationZh": "西湖，杭州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1176,7 +1274,9 @@
             "originZh": "西湖，杭州",
             "destinationZh": "武林夜市，杭州",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1194,7 +1294,9 @@
             "originZh": "武林夜市，杭州",
             "destinationZh": "杭州仟茉公寓（浙大紫金港店）",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
@@ -1224,7 +1326,9 @@
             "originZh": "杭州仟茉公寓（浙大紫金港店）",
             "destinationZh": "杭州萧山国际机场T4航站楼",
             "mode": "transit",
-            "regionZh": "中国"
+            "regionZh": "杭州",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
           }
         },
         {
