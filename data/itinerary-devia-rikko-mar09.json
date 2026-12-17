@@ -128,7 +128,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "喜茶上海丰盛里LAB店，上海市静安区茂名北路259号",
-            "destinationZh": "The Louis 路易威登之家（兴业太古汇），上海市静安区南京西路789号",
+            "destinationZh": "路易号（上海市静安区南京西路789号兴业太古汇N211店铺）",
             "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -147,7 +147,7 @@
           "activity": "The Louis Shanghai → A Long Time Ago",
           "baiduMap": true,
           "route": {
-            "originZh": "The Louis 路易威登之家（兴业太古汇），上海市静安区南京西路789号",
+            "originZh": "路易号（上海市静安区南京西路789号兴业太古汇N211店铺）",
             "destinationZh": "很久以前羊肉串（南京西路818广场店），上海市静安区南京西路818号818广场B1层",
             "mode": "walking",
             "regionZh": "上海",
