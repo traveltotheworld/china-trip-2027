@@ -27,7 +27,7 @@
           "activity": "Hotel → EKA Tianwu",
           "baiduMap": true,
           "route": {
-            "originZh": "艺龙安悦酒店（上海顾唐路地铁站店），上海市浦东新区",
+            "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海市徐汇区沪闵路8075号虹梅大厦东楼东-1室",
             "destinationZh": "EKA天物，上海市浦东新区金桥路535号",
             "mode": "transit",
             "regionZh": "上海",
@@ -88,7 +88,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "GOODBAI白敬亭品牌店，上海市徐汇区延庆路92号",
-            "destinationZh": "静安雕塑公园，上海市静安区石门二路128号",
+            "destinationZh": "静安雕塑公园1号门，上海市静安区石门二路128号",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -107,8 +107,8 @@
           "activity": "Jing'an Sculpture Park → HEYTEA LAB Fengshengli",
           "baiduMap": true,
           "route": {
-            "originZh": "静安雕塑公园，上海市静安区石门二路128号",
-            "destinationZh": "喜茶HEYTEA LAB丰盛里店，上海市静安区茂名北路259号",
+            "originZh": "静安雕塑公园1号门，上海市静安区石门二路128号",
+            "destinationZh": "喜茶上海丰盛里LAB店，上海市静安区茂名北路259号",
             "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -127,8 +127,8 @@
           "activity": "HEYTEA LAB → The Louis Shanghai & Starbucks",
           "baiduMap": true,
           "route": {
-            "originZh": "喜茶HEYTEA LAB丰盛里店，上海市静安区茂名北路259号",
-            "destinationZh": "The Louis 路易威登之家，上海市静安区南京西路789号兴业太古汇",
+            "originZh": "喜茶上海丰盛里LAB店，上海市静安区茂名北路259号",
+            "destinationZh": "The Louis 路易威登之家（兴业太古汇），上海市静安区南京西路789号",
             "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -147,7 +147,7 @@
           "activity": "The Louis Shanghai → A Long Time Ago",
           "baiduMap": true,
           "route": {
-            "originZh": "The Louis 路易威登之家，上海市静安区南京西路789号兴业太古汇",
+            "originZh": "The Louis 路易威登之家（兴业太古汇），上海市静安区南京西路789号",
             "destinationZh": "很久以前羊肉串（南京西路818广场店），上海市静安区南京西路818号818广场B1层",
             "mode": "walking",
             "regionZh": "上海",
@@ -168,7 +168,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "很久以前羊肉串（南京西路818广场店），上海市静安区南京西路818号818广场B1层",
-            "destinationZh": "艺龙安悦酒店（上海顾唐路地铁站店），上海市浦东新区",
+            "destinationZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海市徐汇区沪闵路8075号虹梅大厦东楼东-1室",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
