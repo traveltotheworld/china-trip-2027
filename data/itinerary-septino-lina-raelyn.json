@@ -528,7 +528,7 @@
         {
           "from": "02:00",
           "to": "02:15",
-          "activity": "Check-in Yilong Anyue Hotel (艺龙安悦酒店｜上海顾唐路地铁站店)",
+          "activity": "Check-in Haiyue Mingting Hotel (海玥名庭酒店｜上海南站锦江乐园地铁站店)",
           "baiduMap": false
         },
         {
@@ -563,8 +563,8 @@
           "activity": "Yuyuan Garden 豫园 - Chenghuangmiao No.1 Shopping Center 上海城隍庙",
           "baiduMap": true,
           "route": {
-            "originZh": "豫园",
-            "destinationZh": "上海城隍庙（城隍庙旅游区）",
+            "originZh": "豫园，上海市黄浦区",
+            "destinationZh": "上海城隍庙，上海市黄浦区",
             "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -712,11 +712,11 @@
         {
           "from": "16:00",
           "to": "17:00",
-          "activity": "Xintiandi 新天地 - Tianzifang 田子坊",
+          "activity": "新天地广场 - 田子坊",
           "baiduMap": true,
           "route": {
-            "originZh": "上海新天地",
-            "destinationZh": "田子坊",
+            "originZh": "新天地广场，上海",
+            "destinationZh": "田子坊，上海市黄浦区",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -931,9 +931,9 @@
           "activity": "Hanshan Temple - Qilishantang Street",
           "baiduMap": true,
           "route": {
-            "originZh": "寒山寺",
-            "destinationZh": "苏州山塘街",
-            "mode": "walking",
+            "originZh": "寒山寺，苏州",
+            "destinationZh": "山塘街，苏州",
+            "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
             "destinationRegionZh": "苏州"
@@ -951,7 +951,7 @@
           "activity": "Qilishantang Street - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "苏州山塘街",
+            "originZh": "山塘街，苏州",
             "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
@@ -1232,7 +1232,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
-            "destinationZh": "灵隐飞来峰",
+            "destinationZh": "灵隐飞来峰，杭州",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1251,7 +1251,7 @@
           "activity": "Feilai Feng - West Lake",
           "baiduMap": true,
           "route": {
-            "originZh": "飞来峰景区",
+            "originZh": "灵隐飞来峰，杭州",
             "destinationZh": "西湖风景名胜区",
             "mode": "transit",
             "regionZh": "杭州",

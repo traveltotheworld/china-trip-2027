@@ -1,4 +1,4 @@
-const CACHE="china-trip-v86-baidu-route-endpoint-fix";
+const CACHE="china-trip-v87-baidumap-poi-checkin-fix";
 const ASSETS=[
   "/assets/china-trip-hero-v29.jpg",
   "/assets/supabase-data.js",
