@@ -289,6 +289,7 @@ async function renderItinerary(){
                                 data-baidu-origin-region="${item.route?.originRegionZh||''}"
                                 data-baidu-destination-region="${item.route?.destinationRegionZh||''}"
                                 data-baidu-region="${item.route?.regionZh||item.baiduQueryRegionZh||'中国'}"
+                                data-baidu-mode="${item.route?.mode||'transit'}"
                                 target="_blank"
                                 rel="noopener"
                                 aria-label="Open this itinerary location in Baidu Maps">🧭 Baidu Maps</a>`
@@ -580,13 +581,13 @@ function splitBaiduRoute(activity){
  return {origin:match[1].trim(),destination:match[2].trim()};
 }
 
-function baiduAppLink(activity,originZh,destinationZh,originRegion,destinationRegion,queryRegion){
+function baiduAppLink(activity,originZh,destinationZh,originRegion,destinationRegion,queryRegion,routeMode){
  const ua=navigator.userAgent||"";
  const android=/Android/i.test(ua);
  const scheme=android?"bdapp":"baidumap";
  const src=android?"andr.chinatrip2027.webapp":"ios.chinatrip2027.webapp";
  if(originZh && destinationZh){
-  const params=new URLSearchParams({origin:originZh,destination:destinationZh,mode:"transit",src});
+  const params=new URLSearchParams({origin:originZh,destination:destinationZh,mode:routeMode||"transit",src});
   if(originRegion && destinationRegion && originRegion!==destinationRegion){
    params.set("origin_region",originRegion);
    params.set("destination_region",destinationRegion);
@@ -612,7 +613,7 @@ function openBaiduMapApp(event){
  document.addEventListener("visibilitychange",onVisibility);
  // Use Baidu's documented direction URI and pass BOTH explicit endpoints.
  window.location.href=baiduAppLink(activity,link.dataset.baiduOrigin,link.dataset.baiduDestination,
-  link.dataset.baiduOriginRegion,link.dataset.baiduDestinationRegion,link.dataset.baiduRegion);
+  link.dataset.baiduOriginRegion,link.dataset.baiduDestinationRegion,link.dataset.baiduRegion,link.dataset.baiduMode);
  window.setTimeout(()=>{
   document.removeEventListener("visibilitychange",onVisibility);
   if(!appOpened) window.open(fallback,"_blank","noopener");

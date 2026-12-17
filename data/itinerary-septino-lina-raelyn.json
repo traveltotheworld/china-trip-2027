@@ -565,7 +565,7 @@
           "route": {
             "originZh": "豫园",
             "destinationZh": "上海城隍庙（城隍庙旅游区）",
-            "mode": "transit",
+            "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
             "destinationRegionZh": "上海"
@@ -696,7 +696,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "武康路",
-            "destinationZh": "上海新天地",
+            "destinationZh": "新天地广场",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -891,7 +891,7 @@
           "activity": "Suzhou Station 苏州站 - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "蘇州火車站美侖酒店",
+            "originZh": "苏州站",
             "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
@@ -912,7 +912,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "蘇州火車站美侖酒店",
-            "destinationZh": "寒山寺，苏州",
+            "destinationZh": "寒山寺",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -931,9 +931,9 @@
           "activity": "Hanshan Temple - Qilishantang Street",
           "baiduMap": true,
           "route": {
-            "originZh": "寒山寺，苏州",
-            "destinationZh": "山塘街（七里山塘），苏州",
-            "mode": "transit",
+            "originZh": "寒山寺",
+            "destinationZh": "苏州山塘街",
+            "mode": "walking",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
             "destinationRegionZh": "苏州"
@@ -951,7 +951,7 @@
           "activity": "Qilishantang Street - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "蘇州火車站美侖酒店",
+            "originZh": "苏州山塘街",
             "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
@@ -990,7 +990,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "蘇州火車站美侖酒店",
-            "destinationZh": "虎丘风景区，苏州",
+            "destinationZh": "虎丘山风景名胜区-虎丘塔",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -1009,8 +1009,8 @@
           "activity": "Tiger Hill Pagoda - Lion Grove Garden",
           "baiduMap": true,
           "route": {
-            "originZh": "虎丘风景区，苏州",
-            "destinationZh": "狮子林，苏州",
+            "originZh": "虎丘山风景名胜区-虎丘塔",
+            "destinationZh": "狮子林",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -1069,7 +1069,7 @@
           "activity": "Pingjiang Road - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "蘇州火車站美侖酒店",
+            "originZh": "平江路历史街区",
             "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
@@ -1232,7 +1232,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
-            "destinationZh": "灵隐寺及飞来峰景区，杭州",
+            "destinationZh": "灵隐飞来峰",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1251,8 +1251,8 @@
           "activity": "Feilai Feng - West Lake",
           "baiduMap": true,
           "route": {
-            "originZh": "飞来峰景区，杭州",
-            "destinationZh": "西湖风景名胜区，杭州",
+            "originZh": "飞来峰景区",
+            "destinationZh": "西湖风景名胜区",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1321,7 +1321,14 @@
           "from": "04:00",
           "to": "05:30",
           "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店） - Hangzhou Xiaoshan International Airport Terminal 4",
-          "baiduMap": false
+          "baiduMap": true,
+          "route": {
+            "originZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
+            "destinationZh": "杭州萧山国际机场T4航站楼",
+            "mode": "transit",
+            "originRegionZh": "杭州",
+            "destinationRegionZh": "杭州"
+          }
         },
         {
           "from": "05:30",
