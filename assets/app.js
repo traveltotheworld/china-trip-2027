@@ -221,7 +221,16 @@ async function loadItineraryForMember(me){
   // path cache here, because it may still contain the previous Group B itinerary.
   const earlyData=await loadFresh(earlyFile);
   const commonData=isSeptinoGroup ? {days:[]} : await loadFresh("data/itinerary-common.json");
-  const days=[...(earlyData.days||[]),...(commonData.days||[])]
+  let commonDays=[...(commonData.days||[])];
+  const memberId=String(me?.id||"").toLowerCase();
+  if(!isSeptinoGroup && ["devia","rikko","riko"].includes(memberId)){
+   const special=await loadFresh("data/itinerary-devia-rikko-mar09.json");
+   const specialDay=(special.days||[]).find(day=>day.date==="2027-03-09");
+   if(specialDay){
+    commonDays=commonDays.map(day=>day.date==="2027-03-09" ? specialDay : day);
+   }
+  }
+  const days=[...(earlyData.days||[]),...commonDays]
    .sort((a,b)=>(a.date||"").localeCompare(b.date||""));
   const payload={groupId:me?.itineraryGroup||me?.id,days};
   saveOfflineItinerary(me?.id,payload);

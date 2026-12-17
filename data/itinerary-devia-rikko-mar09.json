@@ -1,0 +1,117 @@
+{
+  "groupId": "devia-rikko",
+  "appliesTo": [
+    "devia",
+    "rikko"
+  ],
+  "days": [
+    {
+      "date": "2027-03-09",
+      "label": "Tuesday, 09 March 2027",
+      "items": [
+        {
+          "from": "07:00",
+          "to": "09:00",
+          "activity": "Wake up and Take a Bath",
+          "baiduMap": false
+        },
+        {
+          "from": "09:00",
+          "to": "09:45",
+          "activity": "Cari sarapan",
+          "baiduMap": false
+        },
+        {
+          "from": "09:45",
+          "to": "11:05",
+          "activity": "Otw EKA Tianwu",
+          "baiduMap": false
+        },
+        {
+          "from": "11:05",
+          "to": "13:05",
+          "activity": "EKA·Tianwu (EKA 天物)",
+          "baiduMap": false
+        },
+        {
+          "from": "13:05",
+          "to": "13:05",
+          "activity": "Otw 1000 Trees",
+          "baiduMap": false
+        },
+        {
+          "from": "13:05",
+          "to": "14:05",
+          "activity": "1000 pudong tress",
+          "baiduMap": false
+        },
+        {
+          "from": "14:05",
+          "to": "14:37",
+          "activity": "Otw Goodbai Store",
+          "baiduMap": false
+        },
+        {
+          "from": "14:37",
+          "to": "15:37",
+          "activity": "Goodbai Store - Bai Jing Ting",
+          "baiduMap": false
+        },
+        {
+          "from": "15:37",
+          "to": "16:05",
+          "activity": "Otw Jing'an Sculpture Park",
+          "baiduMap": false
+        },
+        {
+          "from": "16:05",
+          "to": "17:45",
+          "activity": "Jing'an Sculpture Park",
+          "baiduMap": false
+        },
+        {
+          "from": "17:45",
+          "to": "18:02",
+          "activity": "Hey Tea Lab",
+          "baiduMap": false
+        },
+        {
+          "from": "18:02",
+          "to": "18:47",
+          "activity": "Hey Tea Lab",
+          "baiduMap": false
+        },
+        {
+          "from": "18:47",
+          "to": "18:54",
+          "activity": "Kapal LV dan Starbucks",
+          "baiduMap": false
+        },
+        {
+          "from": "18:54",
+          "to": "20:24",
+          "activity": "Kapal LV dan Starbucks",
+          "baiduMap": false
+        },
+        {
+          "from": "20:24",
+          "to": "20:24",
+          "activity": "Otw A Long Time Ago",
+          "baiduMap": false
+        },
+        {
+          "from": "20:24",
+          "to": "21:54",
+          "activity": "A long time ago",
+          "baiduMap": false
+        },
+        {
+          "from": "21:54",
+          "to": "",
+          "activity": "otw to hotel",
+          "baiduMap": false
+        }
+      ]
+    }
+  ]
+}
