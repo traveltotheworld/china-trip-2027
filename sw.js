@@ -1,4 +1,4 @@
-const CACHE="china-trip-v90-hotel-tab-itinerary-update";
+const CACHE="china-trip-v91-hotel-tab-force-local";
 const ASSETS=[
   "/assets/china-trip-hero-v29.jpg",
   "/assets/supabase-data.js",

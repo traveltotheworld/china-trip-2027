@@ -417,7 +417,10 @@ async function renderFlights(){
 }
 async function renderHotel(){
  const [hotels,roomData,members]=await Promise.all([
-  getJSON("data/hotels.json"),
+  fetch("data/hotels.json?v=91",{cache:"no-store"}).then(response=>{
+   if(!response.ok) throw new Error("Unable to load the updated hotel list");
+   return response.json();
+  }),
   getJSON("data/room-groups.json"),
   getJSON("data/members.json")
  ]);
