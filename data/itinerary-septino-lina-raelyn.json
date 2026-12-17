@@ -563,8 +563,8 @@
           "activity": "Yuyuan Garden 豫园 - Chenghuangmiao No.1 Shopping Center 上海城隍庙",
           "baiduMap": true,
           "route": {
-            "originZh": "豫园，上海",
-            "destinationZh": "上海城隍庙",
+            "originZh": "豫园",
+            "destinationZh": "上海城隍庙（城隍庙旅游区）",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -695,7 +695,7 @@
           "activity": "Wukang Road 武康路历史文化街 - Xintiandi 新天地",
           "baiduMap": true,
           "route": {
-            "originZh": "武康路历史文化街区，上海",
+            "originZh": "武康路",
             "destinationZh": "上海新天地",
             "mode": "transit",
             "regionZh": "上海",
@@ -716,7 +716,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "上海新天地",
-            "destinationZh": "田子坊，上海",
+            "destinationZh": "田子坊",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -888,11 +888,11 @@
         {
           "from": "12:21",
           "to": "12:36",
-          "activity": "Suzhou Station 苏州站 - Madison Hotel Suzhou Railway Station",
+          "activity": "Suzhou Station 苏州站 - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "苏州站",
-            "destinationZh": "麦迪逊酒店（苏州火车站店），苏州",
+            "originZh": "蘇州火車站美侖酒店",
+            "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -908,10 +908,10 @@
         {
           "from": "14:30",
           "to": "16:00",
-          "activity": "Madison Hotel Suzhou Railway Station - Hanshan Temple",
+          "activity": "蘇州火車站美侖酒店 - Hanshan Temple",
           "baiduMap": true,
           "route": {
-            "originZh": "麦迪逊酒店（苏州火车站店），苏州",
+            "originZh": "蘇州火車站美侖酒店",
             "destinationZh": "寒山寺，苏州",
             "mode": "transit",
             "regionZh": "苏州",
@@ -948,11 +948,11 @@
         {
           "from": "21:00",
           "to": "21:30",
-          "activity": "Qilishantang Street - Madison Hotel Suzhou Railway Station",
+          "activity": "Qilishantang Street - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "山塘街（七里山塘），苏州",
-            "destinationZh": "麦迪逊酒店（苏州火车站店），苏州",
+            "originZh": "蘇州火車站美侖酒店",
+            "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -986,10 +986,10 @@
         {
           "from": "08:00",
           "to": "09:00",
-          "activity": "Madison Hotel Suzhou Railway Station - Tiger Hill Pagoda",
+          "activity": "蘇州火車站美侖酒店 - Tiger Hill Pagoda",
           "baiduMap": true,
           "route": {
-            "originZh": "麦迪逊酒店（苏州火车站店），苏州",
+            "originZh": "蘇州火車站美侖酒店",
             "destinationZh": "虎丘风景区，苏州",
             "mode": "transit",
             "regionZh": "苏州",
@@ -1066,11 +1066,11 @@
         {
           "from": "17:45",
           "to": "19:15",
-          "activity": "Pingjiang Road - Madison Hotel Suzhou Railway Station",
+          "activity": "Pingjiang Road - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "平江路历史街区，苏州",
-            "destinationZh": "麦迪逊酒店（苏州火车站店），苏州",
+            "originZh": "蘇州火車站美侖酒店",
+            "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -1086,10 +1086,10 @@
         {
           "from": "19:30",
           "to": "19:45",
-          "activity": "Madison Hotel Suzhou Railway Station - Suzhou Station",
+          "activity": "蘇州火車站美侖酒店 - Suzhou Station",
           "baiduMap": true,
           "route": {
-            "originZh": "麦迪逊酒店（苏州火车站店），苏州",
+            "originZh": "蘇州火車站美侖酒店",
             "destinationZh": "苏州站",
             "mode": "transit",
             "regionZh": "苏州",
@@ -1126,11 +1126,11 @@
         {
           "from": "22:52",
           "to": "00:22",
-          "activity": "Hangzhou West Railway Station - Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店）",
+          "activity": "Hangzhou West Railway Station - Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店）",
           "baiduMap": true,
           "route": {
             "originZh": "杭州西站",
-            "destinationZh": "杭州仟茉公寓（浙大紫金港店）",
+            "destinationZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1140,7 +1140,7 @@
         {
           "from": "00:22",
           "to": "00:30",
-          "activity": "Check-in Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店）",
+          "activity": "Check-in Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店）",
           "baiduMap": false
         },
         {
@@ -1170,10 +1170,10 @@
         {
           "from": "10:30",
           "to": "12:30",
-          "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店） - Song Dynasty Town",
+          "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店） - Song Dynasty Town",
           "baiduMap": true,
           "route": {
-            "originZh": "杭州仟茉公寓（浙大紫金港店）",
+            "originZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
             "destinationZh": "杭州宋城",
             "mode": "transit",
             "regionZh": "杭州",
@@ -1190,11 +1190,11 @@
         {
           "from": "20:00",
           "to": "22:00",
-          "activity": "Song Dynasty Town - Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店）",
+          "activity": "Song Dynasty Town - Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店）",
           "baiduMap": true,
           "route": {
             "originZh": "杭州宋城",
-            "destinationZh": "杭州仟茉公寓（浙大紫金港店）",
+            "destinationZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1228,10 +1228,10 @@
         {
           "from": "08:30",
           "to": "10:00",
-          "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店） - Lingyin Temple & Feilai Feng",
+          "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店） - Lingyin Temple & Feilai Feng",
           "baiduMap": true,
           "route": {
-            "originZh": "杭州仟茉公寓（浙大紫金港店）",
+            "originZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
             "destinationZh": "灵隐寺及飞来峰景区，杭州",
             "mode": "transit",
             "regionZh": "杭州",
@@ -1252,7 +1252,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "飞来峰景区，杭州",
-            "destinationZh": "西湖，杭州",
+            "destinationZh": "西湖风景名胜区，杭州",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1288,11 +1288,11 @@
         {
           "from": "21:30",
           "to": "22:30",
-          "activity": "Wulin Road Night Market - Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店）",
+          "activity": "Wulin Road Night Market - Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店）",
           "baiduMap": true,
           "route": {
             "originZh": "武林夜市，杭州",
-            "destinationZh": "杭州仟茉公寓（浙大紫金港店）",
+            "destinationZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
@@ -1320,7 +1320,7 @@
         {
           "from": "04:00",
           "to": "05:30",
-          "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州仟茉公寓（浙大紫金港店） - Hangzhou Xiaoshan International Airport Terminal 4",
+          "activity": "Hangzhou Yi Apartment (Zheda Zijingang Branch) 杭州西湖區仟茉公寓（浙大紫金港店） - Hangzhou Xiaoshan International Airport Terminal 4",
           "baiduMap": false
         },
         {
