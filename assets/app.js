@@ -427,14 +427,18 @@ async function renderHotel(){
 
  const allRooms=(roomData.regions&&roomData.regions[0]&&roomData.regions[0].rooms)||[];
  const ownRooms=[{room:"Room 1",members:["Septino","Lina","Raelyn Xenaria Jayanthi"]}];
+ const currentMember=members.find(member=>member.id===getMemberId())||members[0];
+ const isSeptinoGroup=currentMember?.itineraryGroup==="septino-lina-raelyn";
+ const visibleHotels=hotels.filter(hotel=>isSeptinoGroup || hotel.city!=="Wuxi");
 
- $("#content").innerHTML=hotels.map(hotel=>{
+ $("#content").innerHTML=visibleHotels.map(hotel=>{
   const rooms=hotel.city==="Wuxi" ? ownRooms : allRooms;
+  const displayDates=(!isSeptinoGroup && hotel.city==="Shanghai") ? "07–10 Mar 2027" : hotel.dates;
   return `
   <section class="hotel-city-card">
    <div class="hotel-city-head">
     <div class="hotel-city-copy">
-     <span class="eyebrow">${hotel.city} • ${hotel.dates||""}</span>
+     <span class="eyebrow">${hotel.city} • ${displayDates||""}</span>
      <h2>${hotel.name}</h2>
      <div class="hotel-address">${hotel.address||""}</div>
     </div>
