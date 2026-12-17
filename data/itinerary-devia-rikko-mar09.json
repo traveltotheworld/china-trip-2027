@@ -18,98 +18,162 @@
         {
           "from": "09:00",
           "to": "09:45",
-          "activity": "Cari sarapan",
+          "activity": "Breakfast nearby",
           "baiduMap": false
         },
         {
           "from": "09:45",
           "to": "11:05",
-          "activity": "Otw EKA Tianwu",
-          "baiduMap": false
+          "activity": "Hotel → EKA Tianwu",
+          "baiduMap": true,
+          "route": {
+            "originZh": "艺龙安悦酒店（上海顾唐路地铁站店），上海市浦东新区",
+            "destinationZh": "EKA天物，上海市浦东新区金桥路535号",
+            "mode": "transit",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "11:05",
           "to": "13:05",
-          "activity": "EKA·Tianwu (EKA 天物)",
+          "activity": "Explore EKA Tianwu (EKA 天物)",
           "baiduMap": false
         },
         {
           "from": "13:05",
           "to": "13:05",
-          "activity": "Otw 1000 Trees",
-          "baiduMap": false
+          "activity": "EKA Tianwu → Tian An 1000 Trees",
+          "baiduMap": true,
+          "route": {
+            "originZh": "EKA天物，上海市浦东新区金桥路535号",
+            "destinationZh": "天安千树，上海市普陀区莫干山路600号",
+            "mode": "transit",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "13:05",
           "to": "14:05",
-          "activity": "1000 pudong tress",
+          "activity": "Explore Tian An 1000 Trees (天安千树)",
           "baiduMap": false
         },
         {
           "from": "14:05",
           "to": "14:37",
-          "activity": "Otw Goodbai Store",
-          "baiduMap": false
+          "activity": "Tian An 1000 Trees → GOODBAI Store",
+          "baiduMap": true,
+          "route": {
+            "originZh": "天安千树，上海市普陀区莫干山路600号",
+            "destinationZh": "GOODBAI白敬亭品牌店，上海市徐汇区延庆路92号",
+            "mode": "transit",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "14:37",
           "to": "15:37",
-          "activity": "Goodbai Store - Bai Jing Ting",
+          "activity": "GOODBAI Store (Bai Jingting)",
           "baiduMap": false
         },
         {
           "from": "15:37",
           "to": "16:05",
-          "activity": "Otw Jing'an Sculpture Park",
-          "baiduMap": false
+          "activity": "GOODBAI Store → Jing'an Sculpture Park",
+          "baiduMap": true,
+          "route": {
+            "originZh": "GOODBAI白敬亭品牌店，上海市徐汇区延庆路92号",
+            "destinationZh": "静安雕塑公园，上海市静安区石门二路128号",
+            "mode": "transit",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "16:05",
           "to": "17:45",
-          "activity": "Jing'an Sculpture Park",
+          "activity": "Explore Jing'an Sculpture Park (静安雕塑公园)",
           "baiduMap": false
         },
         {
           "from": "17:45",
           "to": "18:02",
-          "activity": "Hey Tea Lab",
-          "baiduMap": false
+          "activity": "Jing'an Sculpture Park → HEYTEA LAB Fengshengli",
+          "baiduMap": true,
+          "route": {
+            "originZh": "静安雕塑公园，上海市静安区石门二路128号",
+            "destinationZh": "喜茶HEYTEA LAB丰盛里店，上海市静安区茂名北路259号",
+            "mode": "walking",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "18:02",
           "to": "18:47",
-          "activity": "Hey Tea Lab",
+          "activity": "Explore HEYTEA LAB Fengshengli",
           "baiduMap": false
         },
         {
           "from": "18:47",
           "to": "18:54",
-          "activity": "Kapal LV dan Starbucks",
-          "baiduMap": false
+          "activity": "HEYTEA LAB → The Louis Shanghai & Starbucks",
+          "baiduMap": true,
+          "route": {
+            "originZh": "喜茶HEYTEA LAB丰盛里店，上海市静安区茂名北路259号",
+            "destinationZh": "The Louis 路易威登之家，上海市静安区南京西路789号兴业太古汇",
+            "mode": "walking",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "18:54",
           "to": "20:24",
-          "activity": "Kapal LV dan Starbucks",
+          "activity": "Explore The Louis Shanghai (路易威登之家) & nearby Starbucks",
           "baiduMap": false
         },
         {
           "from": "20:24",
           "to": "20:24",
-          "activity": "Otw A Long Time Ago",
-          "baiduMap": false
+          "activity": "The Louis Shanghai → A Long Time Ago",
+          "baiduMap": true,
+          "route": {
+            "originZh": "The Louis 路易威登之家，上海市静安区南京西路789号兴业太古汇",
+            "destinationZh": "很久以前羊肉串（南京西路818广场店），上海市静安区南京西路818号818广场B1层",
+            "mode": "walking",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         },
         {
           "from": "20:24",
           "to": "21:54",
-          "activity": "A long time ago",
+          "activity": "Dinner at A Long Time Ago (很久以前羊肉串)",
           "baiduMap": false
         },
         {
           "from": "21:54",
           "to": "",
-          "activity": "otw to hotel",
-          "baiduMap": false
+          "activity": "A Long Time Ago → Hotel",
+          "baiduMap": true,
+          "route": {
+            "originZh": "很久以前羊肉串（南京西路818广场店），上海市静安区南京西路818号818广场B1层",
+            "destinationZh": "艺龙安悦酒店（上海顾唐路地铁站店），上海市浦东新区",
+            "mode": "transit",
+            "regionZh": "上海",
+            "originRegionZh": "上海",
+            "destinationRegionZh": "上海"
+          }
         }
       ]
     }
