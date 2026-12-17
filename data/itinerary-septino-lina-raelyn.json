@@ -940,11 +940,15 @@
           "baiduMap": true,
           "route": {
             "originZh": "寒山寺，苏州",
-            "destinationZh": "苏州山塘街，江苏省苏州市姑苏区北浩弄",
+            "destinationZh": "苏州山塘街，江苏省苏州市姑苏区山塘街177号",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
-            "destinationRegionZh": "苏州"
+            "destinationRegionZh": "苏州",
+            "destinationCoord": {
+              "lat": 31.323624,
+              "lng": 120.608722
+            }
           }
         },
         {
@@ -959,12 +963,16 @@
           "activity": "Qilishantang Street - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "苏州山塘街，江苏省苏州市姑苏区北浩弄",
+            "originZh": "苏州山塘街，江苏省苏州市姑苏区山塘街177号",
             "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
-            "destinationRegionZh": "苏州"
+            "destinationRegionZh": "苏州",
+            "originCoord": {
+              "lat": 31.323624,
+              "lng": 120.608722
+            }
           }
         },
         {
