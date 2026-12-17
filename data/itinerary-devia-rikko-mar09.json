@@ -128,7 +128,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "喜茶上海丰盛里LAB店，上海市静安区茂名北路259号",
-            "destinationZh": "路易号（上海市静安区南京西路789号兴业太古汇N211店铺）",
+            "destinationZh": "LV路易号巨轮概念旗舰店（兴业太古汇店），上海市静安区南京西路789号兴业太古汇F2",
             "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
@@ -138,7 +138,7 @@
         {
           "from": "18:54",
           "to": "20:24",
-          "activity": "Explore The Louis Shanghai (路易威登之家) & nearby Starbucks",
+          "activity": "Explore LV路易号巨轮概念旗舰店（兴业太古汇店） & nearby Starbucks",
           "baiduMap": false
         },
         {
@@ -147,7 +147,7 @@
           "activity": "The Louis Shanghai → A Long Time Ago",
           "baiduMap": true,
           "route": {
-            "originZh": "路易号（上海市静安区南京西路789号兴业太古汇N211店铺）",
+            "originZh": "LV路易号巨轮概念旗舰店（兴业太古汇店），上海市静安区南京西路789号兴业太古汇F2",
             "destinationZh": "很久以前羊肉串（南京西路818广场店），上海市静安区南京西路818号818广场B1层",
             "mode": "walking",
             "regionZh": "上海",

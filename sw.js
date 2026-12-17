@@ -1,4 +1,4 @@
-const CACHE="china-trip-v97-louhao-haiyue-chinese";
+const CACHE="china-trip-v98-lv-louhao-poi-first-result";
 const ASSETS=[
   "/assets/china-trip-hero-v29.jpg",
   "/assets/supabase-data.js",
