@@ -286,6 +286,8 @@ async function renderItinerary(){
                                 data-baidu-query="${item.baiduQueryZh||item.activity}"
                                 data-baidu-origin="${item.route?.originZh||''}"
                                 data-baidu-destination="${item.route?.destinationZh||''}"
+                                data-baidu-origin-coord="${item.route?.originCoord ? `${item.route.originCoord.lat},${item.route.originCoord.lng}` : ''}"
+                                data-baidu-destination-coord="${item.route?.destinationCoord ? `${item.route.destinationCoord.lat},${item.route.destinationCoord.lng}` : ''}"
                                 data-baidu-origin-region="${item.route?.originRegionZh||''}"
                                 data-baidu-destination-region="${item.route?.destinationRegionZh||''}"
                                 data-baidu-region="${item.route?.regionZh||item.baiduQueryRegionZh||'中国'}"
@@ -550,14 +552,22 @@ async function renderTripInfo(){
 }
 
 
+function baiduCoordinateEndpoint(coord,name){
+ if(!coord || !Number.isFinite(Number(coord.lat)) || !Number.isFinite(Number(coord.lng))) return name;
+ return `name:${name}|latlng:${Number(coord.lat)},${Number(coord.lng)}`;
+}
+
 function baiduDirectionLink(route){
+ const origin=baiduCoordinateEndpoint(route.originCoord,route.originZh);
+ const destination=baiduCoordinateEndpoint(route.destinationCoord,route.destinationZh);
  const params=new URLSearchParams({
-  origin:route.originZh,
-  destination:route.destinationZh,
+  origin,
+  destination,
   mode:route.mode||"transit",
   output:"html",
   src:"webapp.chinatrip2027"
  });
+ if(route.originCoord || route.destinationCoord) params.set("coord_type","bd09ll");
  if(route.originRegionZh && route.destinationRegionZh && route.originRegionZh!==route.destinationRegionZh){
   params.set("origin_region",route.originRegionZh);
   params.set("destination_region",route.destinationRegionZh);
@@ -581,13 +591,25 @@ function splitBaiduRoute(activity){
  return {origin:match[1].trim(),destination:match[2].trim()};
 }
 
-function baiduAppLink(activity,originZh,destinationZh,originRegion,destinationRegion,queryRegion,routeMode){
+function baiduAppLink(activity,originZh,destinationZh,originRegion,destinationRegion,queryRegion,routeMode,originCoordText,destinationCoordText){
  const ua=navigator.userAgent||"";
  const android=/Android/i.test(ua);
  const scheme=android?"bdapp":"baidumap";
  const src=android?"andr.chinatrip2027.webapp":"ios.chinatrip2027.webapp";
  if(originZh && destinationZh){
-  const params=new URLSearchParams({origin:originZh,destination:destinationZh,mode:routeMode||"transit",src});
+  const endpoint=(coord,name)=>{
+   if(!coord) return name;
+   const parts=coord.split(",").map(Number);
+   if(parts.length!==2 || !parts.every(Number.isFinite)) return name;
+   return `name:${name}|latlng:${parts[0]},${parts[1]}`;
+  };
+  const params=new URLSearchParams({
+   origin:endpoint(originCoordText,originZh),
+   destination:endpoint(destinationCoordText,destinationZh),
+   mode:routeMode||"transit",
+   src
+  });
+  if(originCoordText || destinationCoordText) params.set("coord_type","bd09ll");
   if(originRegion && destinationRegion && originRegion!==destinationRegion){
    params.set("origin_region",originRegion);
    params.set("destination_region",destinationRegion);
@@ -613,7 +635,8 @@ function openBaiduMapApp(event){
  document.addEventListener("visibilitychange",onVisibility);
  // Use Baidu's documented direction URI and pass BOTH explicit endpoints.
  window.location.href=baiduAppLink(activity,link.dataset.baiduOrigin,link.dataset.baiduDestination,
-  link.dataset.baiduOriginRegion,link.dataset.baiduDestinationRegion,link.dataset.baiduRegion,link.dataset.baiduMode);
+  link.dataset.baiduOriginRegion,link.dataset.baiduDestinationRegion,link.dataset.baiduRegion,link.dataset.baiduMode,
+  link.dataset.baiduOriginCoord,link.dataset.baiduDestinationCoord);
  window.setTimeout(()=>{
   document.removeEventListener("visibilitychange",onVisibility);
   if(!appOpened) window.open(fallback,"_blank","noopener");

@@ -544,11 +544,15 @@
           "baiduMap": true,
           "route": {
             "originZh": "海玥名庭酒店（上海南站锦江乐园地铁站店），上海",
-            "destinationZh": "豫园，上海",
+            "destinationZh": "上海豫园，上海市黄浦区福佑路168号",
             "mode": "transit",
             "regionZh": "上海",
             "originRegionZh": "上海",
-            "destinationRegionZh": "上海"
+            "destinationRegionZh": "上海",
+            "destinationCoord": {
+              "lat": 31.233382,
+              "lng": 121.499103
+            }
           }
         },
         {
@@ -563,12 +567,16 @@
           "activity": "Yuyuan Garden 豫园 - Chenghuangmiao No.1 Shopping Center 上海城隍庙",
           "baiduMap": true,
           "route": {
-            "originZh": "豫园，上海市黄浦区",
+            "originZh": "上海豫园，上海市黄浦区福佑路168号",
             "destinationZh": "上海城隍庙，上海市黄浦区",
             "mode": "walking",
             "regionZh": "上海",
             "originRegionZh": "上海",
-            "destinationRegionZh": "上海"
+            "destinationRegionZh": "上海",
+            "originCoord": {
+              "lat": 31.233382,
+              "lng": 121.499103
+            }
           }
         },
         {
@@ -932,7 +940,7 @@
           "baiduMap": true,
           "route": {
             "originZh": "寒山寺，苏州",
-            "destinationZh": "山塘街，苏州",
+            "destinationZh": "苏州山塘街，江苏省苏州市姑苏区北浩弄",
             "mode": "transit",
             "regionZh": "苏州",
             "originRegionZh": "苏州",
@@ -951,7 +959,7 @@
           "activity": "Qilishantang Street - 蘇州火車站美侖酒店",
           "baiduMap": true,
           "route": {
-            "originZh": "山塘街，苏州",
+            "originZh": "苏州山塘街，江苏省苏州市姑苏区北浩弄",
             "destinationZh": "蘇州火車站美侖酒店",
             "mode": "transit",
             "regionZh": "苏州",
@@ -1232,11 +1240,15 @@
           "baiduMap": true,
           "route": {
             "originZh": "杭州西湖區仟茉公寓（浙大紫金港店）",
-            "destinationZh": "灵隐飞来峰，杭州",
+            "destinationZh": "灵隐飞来峰，浙江省杭州市西湖区灵隐路法云弄1号",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
-            "destinationRegionZh": "杭州"
+            "destinationRegionZh": "杭州",
+            "destinationCoord": {
+              "lat": 30.24658,
+              "lng": 120.108024
+            }
           }
         },
         {
@@ -1251,12 +1263,16 @@
           "activity": "Feilai Feng - West Lake",
           "baiduMap": true,
           "route": {
-            "originZh": "灵隐飞来峰，杭州",
+            "originZh": "灵隐飞来峰，浙江省杭州市西湖区灵隐路法云弄1号",
             "destinationZh": "西湖风景名胜区",
             "mode": "transit",
             "regionZh": "杭州",
             "originRegionZh": "杭州",
-            "destinationRegionZh": "杭州"
+            "destinationRegionZh": "杭州",
+            "originCoord": {
+              "lat": 30.24658,
+              "lng": 120.108024
+            }
           }
         },
         {
